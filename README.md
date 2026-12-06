@@ -2,7 +2,7 @@
 
 A to-do app built with React and Vite.
 
-**Live demo at:** https://vercel.com/me-bccd/to-do-app-zgt5
+**Live demo at:** https://to-do-app-zgt5.vercel.app/
 
 ## Screenshots
 ![Home](screenshots/home.png)

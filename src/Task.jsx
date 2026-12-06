@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react'
-import { v4 as uuidv4 } from 'uuid';
 import { MdDelete } from "react-icons/md";
 import { MdEdit } from "react-icons/md";
 import { IoMdAdd } from "react-icons/io";
@@ -31,7 +30,7 @@ const Task = () => {
       setEditingId(null)
     }
     else {
-      setTasks([...tasks, { id: uuidv4(), task, isCompleted: false }])
+      setTasks([...tasks, { id: crypto.randomUUID(), task, isCompleted: false }])
     }
     setTask("")
 
